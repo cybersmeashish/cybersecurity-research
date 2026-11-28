@@ -92,5 +92,15 @@
       "folder": "frameworks/proactive-threat-hunting",
       "stage": "Operating framework and tested local reference queries"
     }
+  ],
+  "literature_collections": [
+    {
+      "id": "AI-LIT-001",
+      "title": "AI security research",
+      "folder": "research/ai-security-research",
+      "description": "Adversarial attacks, privacy, backdoors, and LLM security.",
+      "paper_count": 10,
+      "stage": "Credited literature notes; reproductions proposed, not performed"
+    }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "id": "06",
+  "arxiv": "1708.06733v1",
+  "category": "Backdoors and supply chain",
+  "user_reference": "https://arxiv.org/abs/1708.06733",
+  "title": "BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain",
+  "authors": [
+    "Gu, Tianyu",
+    "Dolan-Gavitt, Brendan",
+    "Garg, Siddharth"
+  ],
+  "citation_date": "2017/08/22",
+  "citation_online_date": "2017/08/22",
+  "selected_version": "1708.06733v1",
+  "version_history": [
+    1,
+    2
+  ],
+  "source_url": "https://arxiv.org/abs/1708.06733v1",
+  "version_url": "https://arxiv.org/abs/1708.06733v1",
+  "pdf_url": "https://arxiv.org/pdf/1708.06733",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/1708.06733v1",
+    "resolved_url": "https://arxiv.org/abs/1708.06733v1",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:46.008885+00:00",
+    "raw_html_sha256": "8fb6bea550baa12f517adabdd575bb327ad54db66e22619ada4f11dac11e1986"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "folder": "06-badnets-machine-learning-model-supply-chain",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2017",
+  "primary_reading_url": "https://arxiv.org/abs/1708.06733v1"
+}

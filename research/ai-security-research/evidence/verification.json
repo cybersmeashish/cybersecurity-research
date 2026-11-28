@@ -1,0 +1,26 @@
+{
+  "collection": "AI security research",
+  "description": "Adversarial attacks, privacy, backdoors, and LLM security.",
+  "checked_at_utc": "2026-11-28T22:00:40.656534+00:00",
+  "paper_folders": 10,
+  "required_artifacts_per_paper": 5,
+  "primary_page_receipts": 12,
+  "catalog_csv_consistent": true,
+  "local_repository_markdown_links_checked": 1233,
+  "collection_source_files_hashed": 60,
+  "baseline_commit": "3b3a7a0161744335d4c74d0f92ebca23b0b44a40",
+  "existing_files_byte_preserved": 475,
+  "reviewed_navigation_changes": [
+    "README.md",
+    "portfolio-index.json"
+  ],
+  "root_read_only": true,
+  "workspace_read_only": true,
+  "runtime": {
+    "python": "3.12.16",
+    "os": "Linux",
+    "architecture": "aarch64"
+  },
+  "scope": "Structural and bibliographic checks; no scientific replication or full-method audit",
+  "problems": []
+}

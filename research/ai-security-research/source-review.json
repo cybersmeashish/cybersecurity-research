@@ -1,0 +1,126 @@
+[
+  {
+    "paper_id": "01",
+    "selected_version": "1312.6199v4",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/1312.6199",
+      "resolved_url": "https://arxiv.org/abs/1312.6199",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:37.085059+00:00",
+      "raw_html_sha256": "2a2df6dd861e265d10abc667ab45e1235068bfadddf5c6d448bee5bd8f71eb08"
+    }
+  },
+  {
+    "paper_id": "02",
+    "selected_version": "1412.6572v2",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/1412.6572v2",
+      "resolved_url": "https://arxiv.org/abs/1412.6572v2",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:37.282684+00:00",
+      "raw_html_sha256": "4d1f0f1323c5760f1135508f40715896f1aa955ebcede9924f12d71560c74307"
+    }
+  },
+  {
+    "paper_id": "03",
+    "selected_version": "1706.06083v4",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/1706.06083",
+      "resolved_url": "https://arxiv.org/abs/1706.06083",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:38.473259+00:00",
+      "raw_html_sha256": "ddf5ada7803eff6237a41b4fbe79a973d9db74bfaf7580e48cb68b931bd9c201"
+    }
+  },
+  {
+    "paper_id": "04",
+    "selected_version": "1609.02943v2",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/1609.02943",
+      "resolved_url": "https://arxiv.org/abs/1609.02943",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:38.682946+00:00",
+      "raw_html_sha256": "2544a0037dcbf64efb925a791ff718a8512bc9ad333b6c1bf6183984a0293003"
+    },
+    "conference_receipt": {
+      "requested_url": "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tramer",
+      "resolved_url": "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tramer",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:40.250158+00:00",
+      "raw_html_sha256": "4045e5526d7a718bbf1ed0c55310a766012e97c11f11467adeaa62b7d90a3818"
+    }
+  },
+  {
+    "paper_id": "05",
+    "selected_version": "1610.05820v2",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/1610.05820",
+      "resolved_url": "https://arxiv.org/abs/1610.05820",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:44.026819+00:00",
+      "raw_html_sha256": "facabf2ec133aaf5b0c3ffc207baa007ba73f0e9c662cd02f6ac10643e98c5a7"
+    }
+  },
+  {
+    "paper_id": "06",
+    "selected_version": "1708.06733v1",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/1708.06733v1",
+      "resolved_url": "https://arxiv.org/abs/1708.06733v1",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:46.008885+00:00",
+      "raw_html_sha256": "8fb6bea550baa12f517adabdd575bb327ad54db66e22619ada4f11dac11e1986"
+    }
+  },
+  {
+    "paper_id": "07",
+    "selected_version": "2012.07805v2",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/2012.07805",
+      "resolved_url": "https://arxiv.org/abs/2012.07805",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:51.059535+00:00",
+      "raw_html_sha256": "321c48a22fa0d955600e4a5dd87f5f751261aa3828e3191a89b48c23814b6477"
+    },
+    "conference_receipt": {
+      "requested_url": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+      "resolved_url": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:54.371581+00:00",
+      "raw_html_sha256": "cbbf0ff2ec65987df2c5478771825b4056940953aff9163291ce6145d7e29e57"
+    }
+  },
+  {
+    "paper_id": "08",
+    "selected_version": "2302.12173v2",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/2302.12173",
+      "resolved_url": "https://arxiv.org/abs/2302.12173",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:44:52.352868+00:00",
+      "raw_html_sha256": "dbdf0bb45f06b2afe28c0eea8bae8ba3557df7171cb971749416baede9ab30d5"
+    }
+  },
+  {
+    "paper_id": "09",
+    "selected_version": "2307.15043v2",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/2307.15043",
+      "resolved_url": "https://arxiv.org/abs/2307.15043",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:48:53.988810+00:00",
+      "raw_html_sha256": "b27a7c765879ef9717289ddf0f172d0c40bedeb94c46847e676382e5fcb0f7de"
+    }
+  },
+  {
+    "paper_id": "10",
+    "selected_version": "2406.13352v3",
+    "arxiv_receipt": {
+      "requested_url": "https://arxiv.org/abs/2406.13352",
+      "resolved_url": "https://arxiv.org/abs/2406.13352",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-11-28T21:45:00.850146+00:00",
+      "raw_html_sha256": "8f3ec7c99e354e60393b8e7e9496ec4e0251d39fcb2678f4b21b0b0e60d04750"
+    }
+  }
+]

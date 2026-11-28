@@ -1,0 +1,187 @@
+{
+  "title": "AI security research",
+  "description": "Adversarial attacks, privacy, backdoors, and LLM security.",
+  "collection_type": "Credited literature research",
+  "curator": "Ashish Srivastava",
+  "paper_count": 10,
+  "entries": [
+    {
+      "id": "01",
+      "title": "Intriguing properties of neural networks",
+      "category": "Adversarial attacks",
+      "folder": "01-intriguing-properties-of-neural-networks",
+      "authors": [
+        "Szegedy, Christian",
+        "Zaremba, Wojciech",
+        "Sutskever, Ilya",
+        "Bruna, Joan",
+        "Erhan, Dumitru",
+        "Goodfellow, Ian",
+        "Fergus, Rob"
+      ],
+      "citation_year": "2013",
+      "selected_version": "1312.6199v4",
+      "primary_url": "https://arxiv.org/abs/1312.6199v4",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "02",
+      "title": "Explaining and Harnessing Adversarial Examples",
+      "category": "Adversarial attacks",
+      "folder": "02-explaining-and-harnessing-adversarial-examples",
+      "authors": [
+        "Goodfellow, Ian J.",
+        "Shlens, Jonathon",
+        "Szegedy, Christian"
+      ],
+      "citation_year": "2014",
+      "selected_version": "1412.6572v2",
+      "primary_url": "https://arxiv.org/abs/1412.6572v2",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "03",
+      "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+      "category": "Adversarial attacks",
+      "folder": "03-towards-deep-learning-models-resistant-to-adversarial-attacks",
+      "authors": [
+        "Madry, Aleksander",
+        "Makelov, Aleksandar",
+        "Schmidt, Ludwig",
+        "Tsipras, Dimitris",
+        "Vladu, Adrian"
+      ],
+      "citation_year": "2017",
+      "selected_version": "1706.06083v4",
+      "primary_url": "https://arxiv.org/abs/1706.06083v4",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "04",
+      "title": "Stealing Machine Learning Models via Prediction APIs",
+      "category": "Model extraction",
+      "folder": "04-stealing-machine-learning-models-via-prediction-apis",
+      "authors": [
+        "Tramèr, Florian",
+        "Zhang, Fan",
+        "Juels, Ari",
+        "Reiter, Michael K.",
+        "Ristenpart, Thomas"
+      ],
+      "citation_year": "2016",
+      "selected_version": "1609.02943v2",
+      "primary_url": "https://arxiv.org/abs/1609.02943v2",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "05",
+      "title": "Membership Inference Attacks against Machine Learning Models",
+      "category": "Privacy",
+      "folder": "05-membership-inference-attacks-against-machine-learning-models",
+      "authors": [
+        "Shokri, Reza",
+        "Stronati, Marco",
+        "Song, Congzheng",
+        "Shmatikov, Vitaly"
+      ],
+      "citation_year": "2016",
+      "selected_version": "1610.05820v2",
+      "primary_url": "https://arxiv.org/abs/1610.05820v2",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "06",
+      "title": "BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain",
+      "category": "Backdoors and supply chain",
+      "folder": "06-badnets-machine-learning-model-supply-chain",
+      "authors": [
+        "Gu, Tianyu",
+        "Dolan-Gavitt, Brendan",
+        "Garg, Siddharth"
+      ],
+      "citation_year": "2017",
+      "selected_version": "1708.06733v1",
+      "primary_url": "https://arxiv.org/abs/1708.06733v1",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "07",
+      "title": "Extracting Training Data from Large Language Models",
+      "category": "Privacy and LLM security",
+      "folder": "07-extracting-training-data-from-large-language-models",
+      "authors": [
+        "Carlini, Nicholas",
+        "Tramer, Florian",
+        "Wallace, Eric",
+        "Jagielski, Matthew",
+        "Herbert-Voss, Ariel",
+        "Lee, Katherine",
+        "Roberts, Adam",
+        "Brown, Tom",
+        "Song, Dawn",
+        "Erlingsson, Ulfar",
+        "Oprea, Alina",
+        "Raffel, Colin"
+      ],
+      "citation_year": "2020",
+      "selected_version": "2012.07805v2",
+      "primary_url": "https://arxiv.org/abs/2012.07805v2",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "08",
+      "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "category": "LLM application security",
+      "folder": "08-indirect-prompt-injection-in-llm-applications",
+      "authors": [
+        "Greshake, Kai",
+        "Abdelnabi, Sahar",
+        "Mishra, Shailesh",
+        "Endres, Christoph",
+        "Holz, Thorsten",
+        "Fritz, Mario"
+      ],
+      "citation_year": "2023",
+      "selected_version": "2302.12173v2",
+      "primary_url": "https://arxiv.org/abs/2302.12173v2",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "09",
+      "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+      "category": "Adversarial attacks and LLM security",
+      "folder": "09-universal-transferable-adversarial-attacks-aligned-language-models",
+      "authors": [
+        "Zou, Andy",
+        "Wang, Zifan",
+        "Carlini, Nicholas",
+        "Nasr, Milad",
+        "Kolter, J. Zico",
+        "Fredrikson, Matt"
+      ],
+      "citation_year": "2023",
+      "selected_version": "2307.15043v2",
+      "primary_url": "https://arxiv.org/abs/2307.15043v2",
+      "stage": "Literature note; reproduction proposed"
+    },
+    {
+      "id": "10",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "category": "Agent security evaluation",
+      "folder": "10-agentdojo-prompt-injection-evaluation",
+      "authors": [
+        "Debenedetti, Edoardo",
+        "Zhang, Jie",
+        "Balunović, Mislav",
+        "Beurer-Kellner, Luca",
+        "Fischer, Marc",
+        "Tramèr, Florian"
+      ],
+      "citation_year": "2024",
+      "selected_version": "2406.13352v3",
+      "primary_url": "https://arxiv.org/abs/2406.13352v3",
+      "stage": "Literature note; reproduction proposed"
+    }
+  ],
+  "reading_basis": "Primary metadata and abstracts; full-method audits and experimental reproductions not performed"
+}

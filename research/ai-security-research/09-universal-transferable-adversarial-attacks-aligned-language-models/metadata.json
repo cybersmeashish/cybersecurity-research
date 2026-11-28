@@ -1,0 +1,39 @@
+{
+  "id": "09",
+  "arxiv": "2307.15043",
+  "category": "Adversarial attacks and LLM security",
+  "user_reference": "https://arxiv.org/abs/2307.15043",
+  "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+  "authors": [
+    "Zou, Andy",
+    "Wang, Zifan",
+    "Carlini, Nicholas",
+    "Nasr, Milad",
+    "Kolter, J. Zico",
+    "Fredrikson, Matt"
+  ],
+  "citation_date": "2023/07/27",
+  "citation_online_date": "2023/12/20",
+  "selected_version": "2307.15043v2",
+  "version_history": [
+    1,
+    2
+  ],
+  "source_url": "https://arxiv.org/abs/2307.15043",
+  "version_url": "https://arxiv.org/abs/2307.15043v2",
+  "pdf_url": "https://arxiv.org/pdf/2307.15043",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/2307.15043",
+    "resolved_url": "https://arxiv.org/abs/2307.15043",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:48:53.988810+00:00",
+    "raw_html_sha256": "b27a7c765879ef9717289ddf0f172d0c40bedeb94c46847e676382e5fcb0f7de"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "folder": "09-universal-transferable-adversarial-attacks-aligned-language-models",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2023",
+  "primary_reading_url": "https://arxiv.org/abs/2307.15043v2"
+}

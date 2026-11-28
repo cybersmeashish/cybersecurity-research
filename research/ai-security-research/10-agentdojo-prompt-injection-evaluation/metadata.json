@@ -1,0 +1,40 @@
+{
+  "id": "10",
+  "arxiv": "2406.13352",
+  "category": "Agent security evaluation",
+  "user_reference": "https://arxiv.org/abs/2406.13352",
+  "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+  "authors": [
+    "Debenedetti, Edoardo",
+    "Zhang, Jie",
+    "Balunović, Mislav",
+    "Beurer-Kellner, Luca",
+    "Fischer, Marc",
+    "Tramèr, Florian"
+  ],
+  "citation_date": "2024/06/19",
+  "citation_online_date": "2024/11/24",
+  "selected_version": "2406.13352v3",
+  "version_history": [
+    1,
+    2,
+    3
+  ],
+  "source_url": "https://arxiv.org/abs/2406.13352",
+  "version_url": "https://arxiv.org/abs/2406.13352v3",
+  "pdf_url": "https://arxiv.org/pdf/2406.13352",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/2406.13352",
+    "resolved_url": "https://arxiv.org/abs/2406.13352",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:45:00.850146+00:00",
+    "raw_html_sha256": "8f3ec7c99e354e60393b8e7e9496ec4e0251d39fcb2678f4b21b0b0e60d04750"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "folder": "10-agentdojo-prompt-injection-evaluation",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2024",
+  "primary_reading_url": "https://arxiv.org/abs/2406.13352v3"
+}

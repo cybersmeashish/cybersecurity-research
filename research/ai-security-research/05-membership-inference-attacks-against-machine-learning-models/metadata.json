@@ -1,0 +1,37 @@
+{
+  "id": "05",
+  "arxiv": "1610.05820",
+  "category": "Privacy",
+  "user_reference": "https://arxiv.org/abs/1610.05820",
+  "title": "Membership Inference Attacks against Machine Learning Models",
+  "authors": [
+    "Shokri, Reza",
+    "Stronati, Marco",
+    "Song, Congzheng",
+    "Shmatikov, Vitaly"
+  ],
+  "citation_date": "2016/10/18",
+  "citation_online_date": "2017/03/31",
+  "selected_version": "1610.05820v2",
+  "version_history": [
+    1,
+    2
+  ],
+  "source_url": "https://arxiv.org/abs/1610.05820",
+  "version_url": "https://arxiv.org/abs/1610.05820v2",
+  "pdf_url": "https://arxiv.org/pdf/1610.05820",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/1610.05820",
+    "resolved_url": "https://arxiv.org/abs/1610.05820",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:44.026819+00:00",
+    "raw_html_sha256": "facabf2ec133aaf5b0c3ffc207baa007ba73f0e9c662cd02f6ac10643e98c5a7"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "folder": "05-membership-inference-attacks-against-machine-learning-models",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2016",
+  "primary_reading_url": "https://arxiv.org/abs/1610.05820v2"
+}

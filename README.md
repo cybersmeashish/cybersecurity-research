@@ -2,12 +2,13 @@
 
 By [Ashish Srivastava](https://github.com/cybersmeashish). Research, defensive frameworks and reproducible evidence for cloud and AI infrastructure security.
 
-## Two self-contained workspaces
+## Research and framework workspaces
 
 | Folder | Content and evidence stage |
 |---|---|
 | [research/001-cloud-ai-infrastructure](research/001-cloud-ai-infrastructure/README.md) | The complete AIA-001 authority-binding study: paper, code, 144 synthetic cases, 24 local mock-runtime cases, provider comparisons, sources and limitations. All original study material is collected here. |
 | [frameworks/proactive-threat-hunting](frameworks/proactive-threat-hunting/README.md) | A proactive hunting operating framework covering 13 telemetry domains, 17 hunt procedures, reusable templates, normalized reference queries and locally tested synthetic scenarios. |
+| [research/ai-security-research](research/ai-security-research/README.md) | Credited literature research on ten papers covering adversarial attacks, privacy, backdoors and LLM security, with annotated notes and proposed reproductions. |
 
 [Research paper](research/001-cloud-ai-infrastructure/studies/001-ai-infrastructure-authority-bindings/PAPER.md) · [Threat-hunting method](frameworks/proactive-threat-hunting/docs/OPERATING-MODEL.md) · [Hunt catalog](frameworks/proactive-threat-hunting/HUNT-CATALOG.md) · [Publication/relocation evidence](migration/README.md).
 

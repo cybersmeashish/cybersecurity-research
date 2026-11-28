@@ -1,0 +1,39 @@
+{
+  "id": "08",
+  "arxiv": "2302.12173",
+  "category": "LLM application security",
+  "user_reference": "https://arxiv.org/abs/2302.12173",
+  "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+  "authors": [
+    "Greshake, Kai",
+    "Abdelnabi, Sahar",
+    "Mishra, Shailesh",
+    "Endres, Christoph",
+    "Holz, Thorsten",
+    "Fritz, Mario"
+  ],
+  "citation_date": "2023/02/23",
+  "citation_online_date": "2023/05/05",
+  "selected_version": "2302.12173v2",
+  "version_history": [
+    1,
+    2
+  ],
+  "source_url": "https://arxiv.org/abs/2302.12173",
+  "version_url": "https://arxiv.org/abs/2302.12173v2",
+  "pdf_url": "https://arxiv.org/pdf/2302.12173",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/2302.12173",
+    "resolved_url": "https://arxiv.org/abs/2302.12173",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:52.352868+00:00",
+    "raw_html_sha256": "dbdf0bb45f06b2afe28c0eea8bae8ba3557df7171cb971749416baede9ab30d5"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "folder": "08-indirect-prompt-injection-in-llm-applications",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2023",
+  "primary_reading_url": "https://arxiv.org/abs/2302.12173v2"
+}

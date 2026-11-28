@@ -1,0 +1,37 @@
+{
+  "id": "02",
+  "arxiv": "1412.6572v2",
+  "category": "Adversarial attacks",
+  "user_reference": "https://arxiv.org/pdf/1412.6572v2.pdf",
+  "title": "Explaining and Harnessing Adversarial Examples",
+  "authors": [
+    "Goodfellow, Ian J.",
+    "Shlens, Jonathon",
+    "Szegedy, Christian"
+  ],
+  "citation_date": "2014/12/20",
+  "citation_online_date": "2015/02/25",
+  "selected_version": "1412.6572v2",
+  "version_history": [
+    1,
+    2,
+    3
+  ],
+  "source_url": "https://arxiv.org/abs/1412.6572v2",
+  "version_url": "https://arxiv.org/abs/1412.6572v2",
+  "pdf_url": "https://arxiv.org/pdf/1412.6572",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/1412.6572v2",
+    "resolved_url": "https://arxiv.org/abs/1412.6572v2",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:37.282684+00:00",
+    "raw_html_sha256": "4d1f0f1323c5760f1135508f40715896f1aa955ebcede9924f12d71560c74307"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "folder": "02-explaining-and-harnessing-adversarial-examples",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2014",
+  "primary_reading_url": "https://arxiv.org/abs/1412.6572v2"
+}

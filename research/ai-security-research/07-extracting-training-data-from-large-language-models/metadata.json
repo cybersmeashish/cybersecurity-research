@@ -1,0 +1,52 @@
+{
+  "id": "07",
+  "arxiv": "2012.07805",
+  "category": "Privacy and LLM security",
+  "user_reference": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+  "title": "Extracting Training Data from Large Language Models",
+  "authors": [
+    "Carlini, Nicholas",
+    "Tramer, Florian",
+    "Wallace, Eric",
+    "Jagielski, Matthew",
+    "Herbert-Voss, Ariel",
+    "Lee, Katherine",
+    "Roberts, Adam",
+    "Brown, Tom",
+    "Song, Dawn",
+    "Erlingsson, Ulfar",
+    "Oprea, Alina",
+    "Raffel, Colin"
+  ],
+  "citation_date": "2020/12/14",
+  "citation_online_date": "2021/06/15",
+  "selected_version": "2012.07805v2",
+  "version_history": [
+    1,
+    2
+  ],
+  "source_url": "https://arxiv.org/abs/2012.07805",
+  "version_url": "https://arxiv.org/abs/2012.07805v2",
+  "pdf_url": "https://arxiv.org/pdf/2012.07805",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/2012.07805",
+    "resolved_url": "https://arxiv.org/abs/2012.07805",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:51.059535+00:00",
+    "raw_html_sha256": "321c48a22fa0d955600e4a5dd87f5f751261aa3828e3191a89b48c23814b6477"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "conference_receipt": {
+    "requested_url": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+    "resolved_url": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:54.371581+00:00",
+    "raw_html_sha256": "cbbf0ff2ec65987df2c5478771825b4056940953aff9163291ce6145d7e29e57"
+  },
+  "folder": "07-extracting-training-data-from-large-language-models",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2020",
+  "primary_reading_url": "https://arxiv.org/abs/2012.07805v2"
+}

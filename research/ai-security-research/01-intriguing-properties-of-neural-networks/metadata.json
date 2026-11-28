@@ -1,0 +1,42 @@
+{
+  "id": "01",
+  "arxiv": "1312.6199",
+  "category": "Adversarial attacks",
+  "user_reference": null,
+  "title": "Intriguing properties of neural networks",
+  "authors": [
+    "Szegedy, Christian",
+    "Zaremba, Wojciech",
+    "Sutskever, Ilya",
+    "Bruna, Joan",
+    "Erhan, Dumitru",
+    "Goodfellow, Ian",
+    "Fergus, Rob"
+  ],
+  "citation_date": "2013/12/21",
+  "citation_online_date": "2014/02/19",
+  "selected_version": "1312.6199v4",
+  "version_history": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "source_url": "https://arxiv.org/abs/1312.6199",
+  "version_url": "https://arxiv.org/abs/1312.6199v4",
+  "pdf_url": "https://arxiv.org/pdf/1312.6199",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/1312.6199",
+    "resolved_url": "https://arxiv.org/abs/1312.6199",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:37.085059+00:00",
+    "raw_html_sha256": "2a2df6dd861e265d10abc667ab45e1235068bfadddf5c6d448bee5bd8f71eb08"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "folder": "01-intriguing-properties-of-neural-networks",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2013",
+  "primary_reading_url": "https://arxiv.org/abs/1312.6199v4"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "04",
+  "arxiv": "1609.02943",
+  "category": "Model extraction",
+  "user_reference": "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tramer",
+  "title": "Stealing Machine Learning Models via Prediction APIs",
+  "authors": [
+    "Tramèr, Florian",
+    "Zhang, Fan",
+    "Juels, Ari",
+    "Reiter, Michael K.",
+    "Ristenpart, Thomas"
+  ],
+  "citation_date": "2016/09/09",
+  "citation_online_date": "2016/10/03",
+  "selected_version": "1609.02943v2",
+  "version_history": [
+    1,
+    2
+  ],
+  "source_url": "https://arxiv.org/abs/1609.02943",
+  "version_url": "https://arxiv.org/abs/1609.02943v2",
+  "pdf_url": "https://arxiv.org/pdf/1609.02943",
+  "receipt": {
+    "requested_url": "https://arxiv.org/abs/1609.02943",
+    "resolved_url": "https://arxiv.org/abs/1609.02943",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:38.682946+00:00",
+    "raw_html_sha256": "2544a0037dcbf64efb925a791ff718a8512bc9ad333b6c1bf6183984a0293003"
+  },
+  "reading_basis": "Primary metadata and abstract; no full-method audit or experimental replication performed",
+  "conference_receipt": {
+    "requested_url": "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tramer",
+    "resolved_url": "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tramer",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-28T21:44:40.250158+00:00",
+    "raw_html_sha256": "4045e5526d7a718bbf1ed0c55310a766012e97c11f11467adeaa62b7d90a3818"
+  },
+  "folder": "04-stealing-machine-learning-models-via-prediction-apis",
+  "curator": "Ashish Srivastava",
+  "research_type": "Credited literature research notes",
+  "stage": "Primary metadata/abstract reviewed; reproduction proposed, not performed",
+  "citation_year_from_source": "2016",
+  "primary_reading_url": "https://arxiv.org/abs/1609.02943v2"
+}
