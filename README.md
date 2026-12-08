@@ -2,6 +2,10 @@
 
 By [Ashish Srivastava](https://github.com/cybersmeashish). Research, defensive frameworks and reproducible evidence for cloud and AI infrastructure security.
 
+## Vulnerability research approach
+
+[**How I discover and analyze vulnerabilities in software and services**](methodologies/VULNERABILITY-RESEARCH-APPROACH.md) documents my workflow from system understanding and falsifiable hypotheses to reproducible evidence, root-cause analysis, remediation, regression checks and coordinated disclosure. It includes a synthetic background-export walkthrough and reusable research, finding and patch-validation records. **Stage:** documented methodology; the walkthrough is not an executed experiment or a disclosed product vulnerability.
+
 ## Research and framework workspaces
 
 | Folder | Content and evidence stage |

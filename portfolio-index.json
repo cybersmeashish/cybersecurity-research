@@ -102,5 +102,15 @@
       "paper_count": 10,
       "stage": "Credited literature notes; reproductions proposed, not performed"
     }
+  ],
+  "methodologies": [
+    {
+      "id": "VRM-001",
+      "title": "How I discover and analyze vulnerabilities in software and services",
+      "folder": "methodologies",
+      "document": "methodologies/VULNERABILITY-RESEARCH-APPROACH.md",
+      "stage": "Documented methodology with a synthetic, unexecuted worked example",
+      "status": "Published approach; no new product vulnerability or validated patch claimed"
+    }
   ]
 }
